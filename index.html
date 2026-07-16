@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Charu Mishra — Frontend & App Developer</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+			rel="stylesheet" />
+		<link rel="stylesheet" href="index.css" />
+		
+	</head>
+	<body>
+		<header>
+			<nav class="wrap">
+				<div class="logo">Charu<span>.</span>Mishra</div>
+				<div class="nav-links">
+					<a href="#skills">Skills</a>
+					<a href="#experience">Experience</a>
+					<a href="#projects">Projects</a>
+					<a href="#contact">Contact</a>
+				</div>
+				<a href="#contact" class="nav-cta">Let's talk</a>
+			</nav>
+		</header>
+
+		<section class="hero wrap">
+			<div>
+				<span class="eyebrow mono">available for opportunities</span>
+				<h1>Charu Mishra</h1>
+				<p class="role">
+					Frontend Developer at <strong>TechPyro</strong>, building responsive
+					web &amp; mobile apps with React, React Native and Next.js — now
+					leveling up into UI/UX with Figma.
+				</p>
+
+				<div class="toggle" role="tablist" aria-label="Switch hero view">
+					<button
+						data-mode="code"
+						class="active"
+						role="tab"
+						aria-selected="true">
+						&lt;/&gt; Code
+					</button>
+					<button data-mode="design" role="tab" aria-selected="false">
+						◇ Design
+					</button>
+				</div>
+
+				<div class="hero-actions">
+					<a href="#projects" class="btn-primary">View projects</a>
+					<a href="#contact" class="btn-ghost">Get in touch</a>
+				</div>
+			</div>
+
+			<div class="panel-stage">
+				<div class="panel active" data-panel="code">
+					<div class="panel-bar">
+						<span class="dot"></span><span class="dot"></span
+						><span class="dot"></span>
+						<span class="label">Hero.jsx</span>
+					</div>
+					<div class="code-body">
+						<div>
+							<span class="c"
+								>// building the interfaces people actually use</span
+							>
+						</div>
+						<div><span class="k">const</span> Developer = {</div>
+						<div>&nbsp;&nbsp;name: <span class="s">'Charu Mishra'</span>,</div>
+						<div>
+							&nbsp;&nbsp;role:
+							<span class="s">'Frontend & App Developer'</span>,
+						</div>
+						<div>
+							&nbsp;&nbsp;stack: [<span class="s">'React'</span>,
+							<span class="s">'Next.js'</span>,
+							<span class="s">'React Native'</span>],
+						</div>
+						<div>
+							&nbsp;&nbsp;learning: <span class="s">'UI/UX in Figma'</span>,
+						</div>
+						<div>};</div>
+						<div></div>
+						<div>
+							<span class="k">export default</span>
+							<span class="tag">Developer</span>;
+						</div>
+					</div>
+				</div>
+
+				<div class="panel" data-panel="design">
+					<div class="panel-bar">
+						<span class="dot"></span><span class="dot"></span
+						><span class="dot"></span>
+						<span class="label">profile-card.fig</span>
+					</div>
+					<div class="design-body">
+						<div class="figma-frame">
+							<div class="fbar">
+								<span>Frame — Profile Card</span><span>360 × 220</span>
+							</div>
+							<div class="row">
+								<div class="fblock avatar"></div>
+								<div
+									style="
+										flex: 1;
+										display: flex;
+										flex-direction: column;
+										gap: 8px;
+									">
+									<div class="fblock line" style="width: 60%"></div>
+									<div
+										class="fblock line"
+										style="width: 40%; opacity: 0.6"></div>
+								</div>
+							</div>
+							<div class="fblock line" style="width: 100%"></div>
+							<div class="fblock line" style="width: 85%; opacity: 0.6"></div>
+							<div class="fblock btn"></div>
+						</div>
+						<div class="figma-frame">
+							<div class="fbar">
+								<span>Component — Nav</span><span>Auto-layout</span>
+							</div>
+							<div class="row" style="justify-content: space-between">
+								<div class="fblock line" style="width: 70px"></div>
+								<div class="row" style="gap: 14px">
+									<div
+										class="fblock line"
+										style="width: 36px; opacity: 0.5"></div>
+									<div
+										class="fblock line"
+										style="width: 36px; opacity: 0.5"></div>
+									<div
+										class="fblock line"
+										style="width: 36px; opacity: 0.5"></div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="skills">
+			<div class="wrap">
+				<div class="section-head reveal">
+					<span class="tag-label">what I work with</span>
+					<h2>Skills &amp; tools</h2>
+				</div>
+				<div class="skills-grid">
+					<div class="skill-card reveal">
+						<h3>Frontend</h3>
+						<p class="sub">Core web development</p>
+						<div class="chip-row">
+							<span class="chip">React.js</span>
+							<span class="chip">Next.js</span>
+							<span class="chip">JavaScript</span>
+							<span class="chip">HTML5</span>
+							<span class="chip">CSS3</span>
+							<span class="chip">Tailwind CSS</span>
+							<span class="chip">PostMan</span>
+						</div>
+					</div>
+					<div class="skill-card reveal">
+						<h3>App Development</h3>
+						<p class="sub">Cross-platform mobile</p>
+						<div class="chip-row">
+							<span class="chip">React Native</span>
+							<span class="chip">API Integration</span>
+							<span class="chip">Responsive UI</span>
+						</div>
+					</div>
+					<div class="skill-card learning reveal">
+						<h3>UI/UX Design</h3>
+						<p class="sub">Currently building this skillset</p>
+						<div class="chip-row">
+							<span class="chip">Figma</span>
+							<span class="chip">Wireframing</span>
+							<span class="chip">Design Systems</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="experience">
+			<div class="wrap">
+				<div class="section-head reveal">
+					<span class="tag-label">career so far</span>
+					<h2>Experience</h2>
+				</div>
+				<div class="timeline">
+					<div class="tl-item current reveal">
+						<div class="tl-date">2026 May — Present</div>
+						<h3>
+							Frontend Developer <span class="badge-current">Current</span>
+						</h3>
+						<div class="company">TechPyro</div>
+						<p>
+							Building responsive web and mobile applications with React.js,
+							React Native, and Next.js — integrating APIs and crafting
+							user-friendly interfaces focused on seamless, scalable
+							experiences.
+						</p>
+					</div>
+					<div class="tl-item reveal">
+						<div class="tl-date mono">July 2025 - April 2026</div>
+						<h3>Frontend Developer Intern</h3>
+						<div class="company">TechPyro</div>
+						<p>
+							Building responsive web with React.js, and Next.js — integrating
+							APIs and crafting user-friendly interfaces focused on seamless,
+							scalable experiences.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="projects">
+			<div class="wrap">
+				<div class="section-head reveal">
+					<span class="tag-label">selected work</span>
+					<h2>Projects</h2>
+				</div>
+				<div class="projects-grid">
+					<div class="project-card reveal">
+						<div class="ptype">WEB · FULL-STACK (NODE.JS)</div>
+						<h3>Blog Website:</h3>
+						<p>
+							Developed a blog platform using Node.js, Express.js, MongoDB, EJS,
+							and JWT authentication, featuring CRUD operations, comments,
+							category filters, media uploads, and a responsive UI.
+						</p>
+						<div class="project-links">
+							<a
+								href="https://github.com/Charu-03Mishra/Blog"
+								target="_blank"
+								rel="noopener noreferrer"
+								>GitHub</a
+							>
+						</div>
+					</div>
+					<div class="project-card reveal">
+						<div class="ptype">MOBILE · REACT NATIVE</div>
+						<h3>TodoKikkers Social Media :</h3>
+						<p>
+							Built a multi-screen social media interface using React Native and
+							Tailwind CSS, featuring Home, Search, Notifications, and User
+							Profile pages with a responsive and user-friendly design.
+						</p>
+						<div class="project-links">
+							<a
+								href="https://github.com/Charu-03Mishra/SocialMedia"
+								target="_blank"
+								rel="noopener noreferrer"
+								>GitHub</a
+							>
+						</div>
+					</div>
+					<div class="project-card reveal">
+						<div class="ptype">WEB · FULL-STACK (NODE.JS)</div>
+						<h3>Scatch Website:</h3>
+						<p>
+							Built a scratch website with user authentication and product
+							management (creation, cart addition, editing, and deletion) using
+							Node.js, Express, EJS, and MongoDB. Implemented JWT for secure
+							authentication and built a frontend CSS.
+						</p>
+						<div class="project-links">
+							<a href="https://github.com/Charu-03Mishra/Blinkit">GitHub</a>
+						</div>
+					</div>
+					<div class="project-card reveal">
+						<div class="ptype">MOBILE · REACT NATIVE</div>
+						<h3>E- commerce :</h3>
+						<p>
+							Developed an Android E-commerce app using React Native and
+							NativeWind CSS, implementing Home, Categories, Search, Cart, and
+							Account features with API integration.
+						</p>
+						<div class="project-links">
+							<a
+								href="https://github.com/Charu-03Mishra/EcommerceAppReactNative"
+								target="_blank"
+								rel="noopener"
+								>GitHub</a
+							>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="contact">
+			<div class="wrap contact-inner">
+				<span class="tag-label reveal">say hello</span>
+				<h2 class="reveal">
+					Open to frontend and app development roles — let's build something
+					together.
+				</h2>
+				<div class="contact-links reveal">
+					<a href="">✉ charumishra.1711@gmail.com</a>
+					<a
+						href="https://github.com/Charu-03Mishra"
+						target="_blank"
+						rel="noopener"
+						>GitHub</a
+					>
+					<a
+						href="https://linkedin.com/in/charu-mishra-a26552331"
+						target="_blank"
+						rel="noopener"
+						>LinkedIn</a
+					>
+				</div>
+			</div>
+		</section>
+
+		<footer>
+			© 2026 Charu Mishra. Built with React, React Native &amp; a growing eye
+			for design.
+		</footer>
+
+		<script src="script.js"></script>
+	</body>
+</html>
